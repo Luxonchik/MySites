@@ -1,18 +1,17 @@
 import {
   Atom,
-  BookOpen,
-  Brain,
-  Briefcase,
-  Calendar,
+  Award,
+  Cloud,
   CodeXml,
   Database,
-  Gauge,
+  Globe,
+  GraduationCap,
+  Languages,
   Monitor,
   Rocket,
   Server,
   Users,
   Wrench,
-  Zap,
   type LucideIcon,
 } from "lucide-react";
 
@@ -40,9 +39,9 @@ export interface Stat {
 }
 
 export const stats: Stat[] = [
-  { icon: Calendar, value: "2+", labelKey: "experience" },
-  { icon: CodeXml, value: "15+", labelKey: "projects" },
-  { icon: Rocket, value: "100%", labelKey: "quality" },
+  { icon: CodeXml, value: "5+", labelKey: "coding" },
+  { icon: Languages, value: "3", labelKey: "languages" },
+  { icon: Globe, value: "2022", labelKey: "korea" },
   { icon: Users, value: "22", labelKey: "age" },
 ];
 
@@ -68,7 +67,7 @@ export const techStack: StackCategory[] = [
   {
     icon: Server,
     titleKey: "backend",
-    items: ["Node.js", "Express", "Java Spring", "Python", "Go"],
+    items: ["Go", "Node.js", "Express", "Java Spring"],
   },
   {
     icon: Database,
@@ -78,7 +77,7 @@ export const techStack: StackCategory[] = [
   {
     icon: Wrench,
     titleKey: "tools",
-    items: ["Git & GitHub", "Docker", "ESLint & Prettier"],
+    items: ["Git & GitHub", "AWS", "Docker", "ESLint & Prettier"],
   },
 ];
 
@@ -90,31 +89,43 @@ export interface CoreSkill {
 export const coreSkills: CoreSkill[] = [
   { icon: Monitor, key: "frontend" },
   { icon: Server, key: "backend" },
-  { icon: Brain, key: "ai" },
-  { icon: Gauge, key: "architecture" },
+  { icon: Cloud, key: "cloud" },
+  { icon: Languages, key: "languages" },
 ];
 
 export interface Project {
   title: string;
   descriptionKey: string;
   tags: string[];
+  status: "live" | "wip";
+  href?: string;
 }
 
 export const projects: Project[] = [
   {
+    title: "Portfolio & Blog",
+    descriptionKey: "portfolio",
+    tags: ["Next.js 16", "TypeScript", "Tailwind", "next-intl"],
+    status: "live",
+    href: "https://github.com/Luxonchik/MySites",
+  },
+  {
     title: "Nexora Analytics",
     descriptionKey: "nexora",
     tags: ["Next.js", "TypeScript", "Tailwind", "Recharts"],
+    status: "wip",
   },
   {
     title: "CodeFlow",
     descriptionKey: "codeflow",
     tags: ["Next.js", "TypeScript", "Tailwind", "Zustand"],
+    status: "wip",
   },
   {
     title: "DevHub API",
     descriptionKey: "devhub",
-    tags: ["Node.js", "Express", "MongoDB", "JWT"],
+    tags: ["Go", "PostgreSQL", "JWT", "Docker"],
+    status: "wip",
   },
 ];
 
@@ -124,10 +135,10 @@ export interface Highlight {
 }
 
 export const experienceHighlights: Highlight[] = [
-  { icon: Briefcase, key: "years" },
-  { icon: Users, key: "fullstack" },
-  { icon: Zap, key: "performance" },
-  { icon: BookOpen, key: "learning" },
+  { icon: GraduationCap, key: "school" },
+  { icon: Globe, key: "dongguk" },
+  { icon: Award, key: "academy" },
+  { icon: Rocket, key: "current" },
 ];
 
 export const contacts = {

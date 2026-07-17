@@ -1,39 +1,39 @@
 {
   "metadata": {
     "title": "니키타 — 프론트엔드 / 백엔드 개발자",
-    "description": "React, TypeScript, Node.js로 빠르고 확장 가능하며 지능적인 웹 애플리케이션을 만드는 개발자 니키타의 포트폴리오입니다."
+    "description": "한국 거주 주니어 개발자 니키타의 포트폴리오입니다. React/TypeScript 기반에 현재 Go에 집중하고 있으며, 첫 개발자 포지션을 찾고 있습니다."
   },
   "nav": {
     "about": "소개",
     "skills": "기술",
     "projects": "프로젝트",
-    "experience": "경력",
+    "experience": "성장 과정",
     "contact": "연락처"
   },
   "hero": {
     "greeting": "안녕하세요, 니키타입니다",
     "titleLine1": "프론트엔드 / 백엔드",
     "titleLine2": "개발자",
-    "description": "빠르고 확장 가능하며 지능적인 웹 애플리케이션을 만드는 22세 개발자입니다. ReactJS와 TypeScript에 가장 강하며, 클린 코드와 최신 기술 및 AI로 실제 문제를 해결하는 것을 좋아합니다.",
+    "description": "한국에 거주하는 22세 개발자입니다. React와 TypeScript 기반의 탄탄한 프론트엔드 실력을 갖추고 있으며, 현재는 Go 백엔드를 깊이 공부하고 있습니다. AWS & Java Spring 6개월 과정을 수료했고, 실제 프로젝트를 만들며 첫 개발자 포지션을 찾고 있습니다.",
     "viewProjects": "프로젝트 보기",
     "contactMe": "연락하기",
     "imageAlt": "빨간 악센트가 있는 어두운 배경 위 개발자의 스타일화된 실루엣"
   },
   "about": {
     "label": "소개",
-    "text": "실제 문제를 해결하는 깔끔하고 확장 가능한 제품을 만듭니다. 성능, 접근성, 뛰어난 사용자 경험을 중요하게 생각합니다. 또한 더 스마트하고 유용한 애플리케이션을 만들기 위해 AI 기술을 탐구하고 있습니다.",
+    "text": "러시아에서 수학·정보 특화 고등학교를 졸업하고 2022년 한국으로 왔습니다. 동국대학교 한국어 과정을 마친 후, IT 아카데미에서 AWS & Java Spring 6개월 과정을 수료했습니다(수료증 보유). 2020년부터 프론트엔드를 개발해 왔고, 지금은 Go에 집중하고 있습니다. 클린 코드와 성능을 중시하며, 시작한 일은 끝까지 해냅니다.",
     "traits": {
       "problemSolver": "뛰어난 문제 해결 능력",
       "performance": "성능 중심",
       "cleanCode": "깔끔하고 유지보수 가능한 코드",
-      "learning": "끊임없는 학습"
+      "learning": "빠르고 꾸준한 학습"
     }
   },
   "stats": {
-    "experience": "년 이상의 경력",
-    "projects": "완료한 프로젝트",
-    "quality": "품질에 집중",
-    "age": "나이"
+    "coding": "년째 코딩 중",
+    "languages": "개 언어: RU · EN · KO",
+    "korea": "년부터 한국 거주",
+    "age": "세"
   },
   "techStack": {
     "label": "기술 스택",
@@ -46,42 +46,47 @@
     "label": "핵심 역량",
     "frontend": {
       "title": "프론트엔드 엔지니어링",
-      "description": "React, Next.js, Tailwind와 최신 도구로 반응형의 접근성 높은 UI를 만듭니다."
+      "description": "React, Next.js, TypeScript, Tailwind로 만드는 반응형·접근성 높은 UI — 2020년부터 쌓아온 가장 강한 분야입니다."
     },
     "backend": {
       "title": "백엔드 개발",
-      "description": "Node.js, Express, Java Spring으로 RESTful API와 백엔드 서비스를 설계합니다."
+      "description": "현재 집중 분야는 Go입니다. REST API, 데이터베이스, 인증. Java Spring은 6개월 과정으로 기초를 다졌습니다."
     },
-    "ai": {
-      "title": "AI 통합",
-      "description": "AI/ML API와 모델을 활용해 지능적인 기능과 자동화를 제공합니다."
+    "cloud": {
+      "title": "AWS & 클라우드",
+      "description": "한국 IT 아카데미에서 AWS 과정을 수료했습니다: 배포, 핵심 서비스, 클라우드 기초."
     },
-    "architecture": {
-      "title": "성능 및 아키텍처",
-      "description": "성능, 모범 사례, 아키텍처에 중점을 둔 깔끔하고 확장 가능한 코드를 작성합니다."
+    "languages": {
+      "title": "RU · EN · KO",
+      "description": "세 가지 언어로 편하게 일할 수 있습니다. 한국어는 서울 동국대학교에서 배웠습니다."
     }
   },
   "projects": {
-    "label": "주요 프로젝트",
-    "viewAll": "모든 프로젝트 보기",
+    "label": "프로젝트",
+    "viewAll": "GitHub에서 더 보기",
+    "status": {
+      "live": "운영 중 · 오픈소스",
+      "wip": "개발 중"
+    },
     "descriptions": {
-      "nexora": "아름다운 차트와 리포트로 비즈니스 지표를 실시간 추적하는 분석 대시보드입니다.",
-      "codeflow": "폴더, 검색, 팀 공유 기능을 갖춘 협업 코드 스니펫 플랫폼입니다.",
-      "devhub": "인증, 역할 관리, 속도 제한을 갖춘 확장 가능한 백엔드 API입니다."
+      "portfolio": "이 웹사이트: Next.js 16 App Router, 정적 생성, next-intl 기반 3개 언어, UI 라이브러리 없이 직접 구현 — 코드는 GitHub에 공개되어 있습니다.",
+      "nexora": "차트와 리포트로 지표를 실시간 추적하는 분석 대시보드입니다.",
+      "codeflow": "폴더, 검색, 공유 기능을 갖춘 협업 코드 스니펫 플랫폼입니다.",
+      "devhub": "인증, 역할 관리, 속도 제한을 갖춘 Go 백엔드 API입니다."
     }
   },
   "experience": {
-    "label": "경력 하이라이트",
+    "label": "성장 과정",
     "items": {
-      "years": "2년 이상의 실무 개발 경험",
-      "fullstack": "고객 및 개인 프로젝트용 풀스택 애플리케이션 개발",
-      "performance": "성능, 확장성, 클린 코드에 대한 확고한 집중",
-      "learning": "끊임없이 배우며 더 나은 코드를 배포"
+      "school": "러시아 수학·정보 특화 고등학교 — 2022년까지",
+      "dongguk": "동국대학교 한국어 과정, 서울",
+      "academy": "IT 아카데미: AWS & Java Spring — 6개월, 수료증",
+      "current": "2020년부터 프론트엔드 독학 · 현재는 Go 집중"
     }
   },
   "footer": {
     "heading": "함께 멋진 것을 만들어봐요",
-    "subheading": "프리랜스 및 정규직 기회 모두 환영합니다.",
+    "subheading": "첫 개발자 포지션을 찾고 있습니다 — 서울 또는 원격. 프리랜스도 환영합니다.",
     "rights": "모든 권리 보유.",
     "builtWith": "<heart></heart>와 많은 커피로 만들었습니다"
   }

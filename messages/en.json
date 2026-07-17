@@ -1,38 +1,38 @@
 {
   "metadata": {
     "title": "Nikita — Frontend / Backend Developer",
-    "description": "Portfolio of Nikita — a developer building fast, scalable, and intelligent web applications with React, TypeScript, and Node.js."
+    "description": "Portfolio of Nikita — a junior developer in South Korea with a React/TypeScript foundation and a current focus on Go. Looking for a first developer role."
   },
   "nav": {
     "about": "About",
     "skills": "Skills",
     "projects": "Projects",
-    "experience": "Experience",
+    "experience": "Background",
     "contact": "Contact"
   },
   "hero": {
     "greeting": "Hi, I'm Nikita",
     "titleLine1": "Frontend / Backend",
     "titleLine2": "Developer",
-    "description": "22-year-old developer focused on building fast, scalable, and intelligent web applications. Strongest in ReactJS and TypeScript with a passion for clean code and solving real-world problems using modern tech and AI.",
+    "description": "22-year-old developer based in South Korea. Solid frontend foundation with React and TypeScript, currently going deeper into backend with Go. Completed a 6-month AWS & Java Spring intensive. Building real projects and looking for my first developer role.",
     "viewProjects": "View projects",
     "contactMe": "Contact me",
     "imageAlt": "Stylized silhouette of a developer on a dark background with red accents"
   },
   "about": {
     "label": "About me",
-    "text": "I build clean, scalable products that solve real problems. I care about performance, accessibility, and great user experience. I also explore AI technologies to build smarter, more helpful applications.",
+    "text": "My path: a math & CS focused school in Russia, then a move to South Korea in 2022 — Korean language program at Dongguk University, followed by a 6-month IT academy (AWS & Java Spring, certified). I've been writing frontend since 2020; these days my main focus is Go. I care about clean code, performance, and I ship what I start.",
     "traits": {
       "problemSolver": "Strong problem solver",
       "performance": "Performance focused",
       "cleanCode": "Clean & maintainable code",
-      "learning": "Always learning"
+      "learning": "Fast, consistent learner"
     }
   },
   "stats": {
-    "experience": "Years experience",
-    "projects": "Projects completed",
-    "quality": "Focus on quality",
+    "coding": "Years writing code",
+    "languages": "Languages: RU · EN · KO",
+    "korea": "In Korea since",
     "age": "Years old"
   },
   "techStack": {
@@ -46,42 +46,47 @@
     "label": "Core skills",
     "frontend": {
       "title": "Frontend Engineering",
-      "description": "Building responsive, accessible UI with React, Next.js, Tailwind, and modern tooling."
+      "description": "Responsive, accessible UI with React, Next.js, TypeScript, and Tailwind — my strongest area since 2020."
     },
     "backend": {
       "title": "Backend Development",
-      "description": "Designing RESTful APIs and backend services with Node.js, Express, and Java Spring."
+      "description": "Current focus: Go. REST APIs, databases, auth. Java Spring foundations from a 6-month intensive."
     },
-    "ai": {
-      "title": "AI Integration",
-      "description": "Leveraging AI/ML APIs and models to deliver intelligent features and automation."
+    "cloud": {
+      "title": "AWS & Cloud",
+      "description": "Completed a certified AWS intensive at a Korean IT academy: deployment, core services, cloud fundamentals."
     },
-    "architecture": {
-      "title": "Performance & Architecture",
-      "description": "Writing clean, scalable code with a focus on performance, best practices, and architecture."
+    "languages": {
+      "title": "RU · EN · KO",
+      "description": "Comfortable working in three languages — including Korean, learned at Dongguk University in Seoul."
     }
   },
   "projects": {
-    "label": "Featured projects",
-    "viewAll": "View all projects",
+    "label": "Projects",
+    "viewAll": "More on GitHub",
+    "status": {
+      "live": "Live · open source",
+      "wip": "In development"
+    },
     "descriptions": {
-      "nexora": "Analytics dashboard for tracking business metrics in real-time with beautiful charts and reports.",
-      "codeflow": "Collaborative code snippets platform with folders, search, and team sharing.",
-      "devhub": "Scalable backend API with auth, role management, and rate limiting."
+      "portfolio": "This website: Next.js 16 App Router, static generation, three languages via next-intl, no UI libraries — the code is on GitHub.",
+      "nexora": "Analytics dashboard for tracking metrics in real-time with charts and reports.",
+      "codeflow": "Collaborative code snippets platform with folders, search, and sharing.",
+      "devhub": "Backend API in Go with auth, role management, and rate limiting."
     }
   },
   "experience": {
-    "label": "Experience highlights",
+    "label": "Background",
     "items": {
-      "years": "2+ years of hands-on development experience",
-      "fullstack": "Built full-stack applications for clients & personal use",
-      "performance": "Strong focus on performance, scalability & clean code",
-      "learning": "Continuously learning and shipping better code"
+      "school": "Math & CS focused high school in Russia — until 2022",
+      "dongguk": "Korean language program at Dongguk University, Seoul",
+      "academy": "IT academy: AWS & Java Spring — 6 months, certified",
+      "current": "Frontend self-taught since 2020 · now focused on Go"
     }
   },
   "footer": {
     "heading": "Let's build something amazing together",
-    "subheading": "Open to freelance and full-time opportunities.",
+    "subheading": "Looking for my first developer role — Seoul or remote. Open to freelance too.",
     "rights": "All rights reserved.",
     "builtWith": "Built with <heart></heart> and lots of coffee"
   }
