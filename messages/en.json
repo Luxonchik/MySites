@@ -31,9 +31,21 @@
   },
   "stats": {
     "coding": "Years writing code",
-    "languages": "Languages: RU · EN · KO",
     "korea": "In Korea since",
     "age": "Years old"
+  },
+  "languages": {
+    "label": "Languages",
+    "names": {
+      "ru": "Russian",
+      "en": "English",
+      "ko": "Korean"
+    },
+    "levels": {
+      "native": "Native",
+      "advanced": "Advanced",
+      "intermediate": "Intermediate"
+    }
   },
   "techStack": {
     "label": "Tech stack",
@@ -75,13 +87,33 @@
       "devhub": "Backend API in Go with auth, role management, and rate limiting."
     }
   },
-  "experience": {
-    "label": "Background",
+  "timeline": {
+    "label": "My path",
     "items": {
-      "school": "Math & CS focused high school in Russia — until 2022",
-      "dongguk": "Korean language program at Dongguk University, Seoul",
-      "academy": "IT academy: AWS & Java Spring — 6 months, certified",
-      "current": "Frontend self-taught since 2020 · now focused on Go"
+      "start": {
+        "title": "First lines of code",
+        "text": "Started with Python and Django in 9th grade — hard, but it hooked me."
+      },
+      "frontend": {
+        "title": "Switched to frontend",
+        "text": "HTML, CSS, JavaScript, then React — self-taught, and it stuck for good."
+      },
+      "move": {
+        "title": "School finished — moved to Korea",
+        "text": "Graduated from a math & CS focused school in Russia and moved to South Korea."
+      },
+      "dongguk": {
+        "title": "Dongguk University, Seoul",
+        "text": "Korean language program — from zero to working proficiency."
+      },
+      "academy": {
+        "title": "IT academy: AWS & Java Spring",
+        "text": "6-month intensive, certified. Backend and cloud fundamentals."
+      },
+      "now": {
+        "title": "Focused on Go",
+        "text": "Building real projects, sharpening backend skills, and looking for my first developer role."
+      }
     }
   },
   "footer": {

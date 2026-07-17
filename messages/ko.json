@@ -31,9 +31,21 @@
   },
   "stats": {
     "coding": "년째 코딩 중",
-    "languages": "개 언어: RU · EN · KO",
     "korea": "년부터 한국 거주",
     "age": "세"
+  },
+  "languages": {
+    "label": "언어",
+    "names": {
+      "ru": "러시아어",
+      "en": "영어",
+      "ko": "한국어"
+    },
+    "levels": {
+      "native": "원어민",
+      "advanced": "고급",
+      "intermediate": "중급"
+    }
   },
   "techStack": {
     "label": "기술 스택",
@@ -75,13 +87,33 @@
       "devhub": "인증, 역할 관리, 속도 제한을 갖춘 Go 백엔드 API입니다."
     }
   },
-  "experience": {
+  "timeline": {
     "label": "성장 과정",
     "items": {
-      "school": "러시아 수학·정보 특화 고등학교 — 2022년까지",
-      "dongguk": "동국대학교 한국어 과정, 서울",
-      "academy": "IT 아카데미: AWS & Java Spring — 6개월, 수료증",
-      "current": "2020년부터 프론트엔드 독학 · 현재는 Go 집중"
+      "start": {
+        "title": "첫 코드",
+        "text": "9학년 때 Python과 Django로 시작했습니다. 어려웠지만 매력에 빠졌습니다."
+      },
+      "frontend": {
+        "title": "프론트엔드로 전환",
+        "text": "HTML, CSS, JavaScript, 그리고 React — 독학으로 시작해 지금까지 이어지고 있습니다."
+      },
+      "move": {
+        "title": "고등학교 졸업 — 한국행",
+        "text": "러시아의 수학·정보 특화 고등학교를 졸업하고 한국으로 왔습니다."
+      },
+      "dongguk": {
+        "title": "동국대학교, 서울",
+        "text": "한국어 과정: 제로부터 업무 가능한 수준까지."
+      },
+      "academy": {
+        "title": "IT 아카데미: AWS & Java Spring",
+        "text": "6개월 집중 과정 수료(수료증). 백엔드와 클라우드 기초."
+      },
+      "now": {
+        "title": "Go 집중",
+        "text": "실제 프로젝트를 만들며 백엔드 실력을 키우고, 첫 개발자 포지션을 찾고 있습니다."
+      }
     }
   },
   "footer": {

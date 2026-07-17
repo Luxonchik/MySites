@@ -5,7 +5,7 @@ import { AboutSection } from "@/components/home/aboutSection";
 import { TechStackSection } from "@/components/home/techStackSection";
 import { CoreSkillsSection } from "@/components/home/coreSkillsSection";
 import { ProjectsSection } from "@/components/home/projectsSection";
-import { ExperienceSection } from "@/components/home/experienceSection";
+import { TimelineSection } from "@/components/home/timelineSection";
 import { SiteFooter } from "@/components/layout/siteFooter";
 
 export default async function Home({ params }: PageProps<"/[locale]">) {
@@ -21,7 +21,7 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
         <TechStackSection />
         <CoreSkillsSection />
         <ProjectsSection />
-        <ExperienceSection />
+        <TimelineSection />
       </main>
       <SiteFooter />
     </>
