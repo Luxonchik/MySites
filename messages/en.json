@@ -65,13 +65,31 @@
       "title": "Backend Development",
       "description": "Current focus: Go. REST APIs, databases, auth. Java Spring foundations from a 6-month intensive."
     },
-    "ai": {
-      "title": "AI-Assisted Development",
-      "description": "AI agents are part of my daily workflow: I configure them with rules and agent docs, supervise the output, and review every line before it ships."
-    },
     "cloud": {
       "title": "AWS & Cloud",
       "description": "Completed a certified AWS intensive at a Korean IT academy: deployment, core services, cloud fundamentals."
+    },
+    "languages": {
+      "title": "RU · EN · KO",
+      "description": "Comfortable working in three languages — including Korean, learned at Dongguk University in Seoul."
+    }
+  },
+  "ai": {
+    "label": "AI in my workflow",
+    "intro": "AI speeds up my development without replacing engineering judgment: agents run on rules I configure, and the final word always belongs to reviews and tests.",
+    "cards": {
+      "daily": {
+        "title": "Daily driver",
+        "text": "Claude Code and agent workflows in everyday work: code generation, refactoring, tests, documentation."
+      },
+      "config": {
+        "title": "Configuration & oversight",
+        "text": "I configure agents per project — rules, agent docs, automations — and monitor the quality of what they produce."
+      },
+      "review": {
+        "title": "Code accountability",
+        "text": "Every line goes through my review: lint, build, and manual checks before it lands in main."
+      }
     }
   },
   "projects": {

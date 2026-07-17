@@ -2,7 +2,6 @@ import {
   Atom,
   Award,
   Bot,
-  BrainCircuit,
   Cloud,
   CodeXml,
   Database,
@@ -12,6 +11,8 @@ import {
   Monitor,
   Rocket,
   Server,
+  Settings2,
+  ShieldCheck,
   Users,
   Wrench,
   type LucideIcon,
@@ -105,12 +106,23 @@ export interface CoreSkill {
   key: string;
 }
 
-// языковую карточку убрали: языки с уровнями уже показаны в панели секции about
 export const coreSkills: CoreSkill[] = [
   { icon: Monitor, key: "frontend" },
   { icon: Server, key: "backend" },
-  { icon: BrainCircuit, key: "ai" },
   { icon: Cloud, key: "cloud" },
+  { icon: Languages, key: "languages" },
+];
+
+export interface AiCard {
+  icon: LucideIcon;
+  key: string;
+}
+
+// отдельная секция про ИИ: использую → настраиваю и слежу → отвечаю за код
+export const aiCards: AiCard[] = [
+  { icon: Bot, key: "daily" },
+  { icon: Settings2, key: "config" },
+  { icon: ShieldCheck, key: "review" },
 ];
 
 export interface Project {

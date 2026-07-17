@@ -3,6 +3,7 @@ import { SiteHeader } from "@/components/layout/siteHeader";
 import { HeroSection } from "@/components/home/heroSection";
 import { AboutSection } from "@/components/home/aboutSection";
 import { TechStackSection } from "@/components/home/techStackSection";
+import { AiSection } from "@/components/home/aiSection";
 import { CoreSkillsSection } from "@/components/home/coreSkillsSection";
 import { ProjectsSection } from "@/components/home/projectsSection";
 import { TimelineSection } from "@/components/home/timelineSection";
@@ -19,6 +20,7 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
         <HeroSection />
         <AboutSection />
         <TechStackSection />
+        <AiSection />
         <CoreSkillsSection />
         <ProjectsSection />
         <TimelineSection />
