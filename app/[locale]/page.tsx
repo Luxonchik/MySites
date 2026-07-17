@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 import { SiteHeader } from "@/components/layout/siteHeader";
 import { HeroSection } from "@/components/home/heroSection";
 import { AboutSection } from "@/components/home/aboutSection";
@@ -7,7 +8,10 @@ import { ProjectsSection } from "@/components/home/projectsSection";
 import { ExperienceSection } from "@/components/home/experienceSection";
 import { SiteFooter } from "@/components/layout/siteFooter";
 
-export default function Home() {
+export default async function Home({ params }: PageProps<"/[locale]">) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
   return (
     <>
       <SiteHeader />

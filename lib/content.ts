@@ -16,54 +16,46 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
+// Тексты живут в messages/<locale>.json; здесь — структура, иконки и непереводимые данные.
+
 export const navLinks = [
-  { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
-  { label: "Projects", href: "#projects" },
-  { label: "Experience", href: "#experience" },
-  { label: "Contact", href: "#contact" },
-];
+  { key: "about", href: "#about" },
+  { key: "skills", href: "#skills" },
+  { key: "projects", href: "#projects" },
+  { key: "experience", href: "#experience" },
+  { key: "contact", href: "#contact" },
+] as const;
 
-export const hero = {
-  greeting: "Hi, I'm Nikita",
-  title: ["Frontend / Backend", "Developer"],
-  description:
-    "22-year-old developer focused on building fast, scalable, and intelligent web applications. Strongest in ReactJS and TypeScript with a passion for clean code and solving real-world problems using modern tech and AI.",
-};
-
-export const about = {
-  text: "I build clean, scalable products that solve real problems. I care about performance, accessibility, and great user experience. I also explore AI technologies to build smarter, more helpful applications.",
-  traits: [
-    "Strong problem solver",
-    "Performance focused",
-    "Clean & maintainable code",
-    "Always learning",
-  ],
-};
+export const aboutTraitKeys = [
+  "problemSolver",
+  "performance",
+  "cleanCode",
+  "learning",
+] as const;
 
 export interface Stat {
   icon: LucideIcon;
   value: string;
-  label: string;
+  labelKey: string;
 }
 
 export const stats: Stat[] = [
-  { icon: Calendar, value: "2+", label: "Years experience" },
-  { icon: CodeXml, value: "15+", label: "Projects completed" },
-  { icon: Rocket, value: "100%", label: "Focus on quality" },
-  { icon: Users, value: "22", label: "Years old" },
+  { icon: Calendar, value: "2+", labelKey: "experience" },
+  { icon: CodeXml, value: "15+", labelKey: "projects" },
+  { icon: Rocket, value: "100%", labelKey: "quality" },
+  { icon: Users, value: "22", labelKey: "age" },
 ];
 
 export interface StackCategory {
   icon: LucideIcon;
-  title: string;
+  titleKey: string;
   items: string[];
 }
 
 export const techStack: StackCategory[] = [
   {
     icon: Atom,
-    title: "Frontend",
+    titleKey: "frontend",
     items: [
       "React",
       "Next.js",
@@ -75,94 +67,67 @@ export const techStack: StackCategory[] = [
   },
   {
     icon: Server,
-    title: "Backend",
+    titleKey: "backend",
     items: ["Node.js", "Express", "Java Spring", "Python", "Go"],
   },
   {
     icon: Database,
-    title: "Databases",
+    titleKey: "databases",
     items: ["MySQL", "MongoDB", "PostgreSQL"],
   },
   {
     icon: Wrench,
-    title: "Tools & Workflow",
+    titleKey: "tools",
     items: ["Git & GitHub", "Docker", "ESLint & Prettier"],
   },
 ];
 
 export interface CoreSkill {
   icon: LucideIcon;
-  title: string;
-  description: string;
+  key: string;
 }
 
 export const coreSkills: CoreSkill[] = [
-  {
-    icon: Monitor,
-    title: "Frontend Engineering",
-    description:
-      "Building responsive, accessible UI with React, Next.js, Tailwind, and modern tooling.",
-  },
-  {
-    icon: Server,
-    title: "Backend Development",
-    description:
-      "Designing RESTful APIs and backend services with Node.js, Express, and Java Spring.",
-  },
-  {
-    icon: Brain,
-    title: "AI Integration",
-    description:
-      "Leveraging AI/ML APIs and models to deliver intelligent features and automation.",
-  },
-  {
-    icon: Gauge,
-    title: "Performance & Architecture",
-    description:
-      "Writing clean, scalable code with a focus on performance, best practices, and architecture.",
-  },
+  { icon: Monitor, key: "frontend" },
+  { icon: Server, key: "backend" },
+  { icon: Brain, key: "ai" },
+  { icon: Gauge, key: "architecture" },
 ];
 
 export interface Project {
   title: string;
-  description: string;
+  descriptionKey: string;
   tags: string[];
 }
 
 export const projects: Project[] = [
   {
     title: "Nexora Analytics",
-    description:
-      "Analytics dashboard for tracking business metrics in real-time with beautiful charts and reports.",
+    descriptionKey: "nexora",
     tags: ["Next.js", "TypeScript", "Tailwind", "Recharts"],
   },
   {
     title: "CodeFlow",
-    description:
-      "Collaborative code snippets platform with folders, search, and team sharing.",
+    descriptionKey: "codeflow",
     tags: ["Next.js", "TypeScript", "Tailwind", "Zustand"],
   },
   {
     title: "DevHub API",
-    description:
-      "Scalable backend API with auth, role management, and rate limiting.",
+    descriptionKey: "devhub",
     tags: ["Node.js", "Express", "MongoDB", "JWT"],
   },
 ];
 
 export interface Highlight {
   icon: LucideIcon;
-  text: string;
+  key: string;
 }
 
 export const experienceHighlights: Highlight[] = [
-  { icon: Briefcase, text: "2+ years of hands-on development experience" },
-  {
-    icon: Users,
-    text: "Built full-stack applications for clients & personal use",
-  },
-  { icon: Zap, text: "Strong focus on performance, scalability & clean code" },
-  { icon: BookOpen, text: "Continuously learning and shipping better code" },
+  { icon: Briefcase, key: "years" },
+  { icon: Users, key: "fullstack" },
+  { icon: Zap, key: "performance" },
+  { icon: BookOpen, key: "learning" },
 ];
 
 export const contacts = {

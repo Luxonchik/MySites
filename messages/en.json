@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "title": "Nikita — Frontend / Backend Developer",
+    "description": "Portfolio of Nikita — a developer building fast, scalable, and intelligent web applications with React, TypeScript, and Node.js."
+  },
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm Nikita",
+    "titleLine1": "Frontend / Backend",
+    "titleLine2": "Developer",
+    "description": "22-year-old developer focused on building fast, scalable, and intelligent web applications. Strongest in ReactJS and TypeScript with a passion for clean code and solving real-world problems using modern tech and AI.",
+    "viewProjects": "View projects",
+    "contactMe": "Contact me",
+    "imageAlt": "Stylized silhouette of a developer on a dark background with red accents"
+  },
+  "about": {
+    "label": "About me",
+    "text": "I build clean, scalable products that solve real problems. I care about performance, accessibility, and great user experience. I also explore AI technologies to build smarter, more helpful applications.",
+    "traits": {
+      "problemSolver": "Strong problem solver",
+      "performance": "Performance focused",
+      "cleanCode": "Clean & maintainable code",
+      "learning": "Always learning"
+    }
+  },
+  "stats": {
+    "experience": "Years experience",
+    "projects": "Projects completed",
+    "quality": "Focus on quality",
+    "age": "Years old"
+  },
+  "techStack": {
+    "label": "Tech stack",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "databases": "Databases",
+    "tools": "Tools & Workflow"
+  },
+  "coreSkills": {
+    "label": "Core skills",
+    "frontend": {
+      "title": "Frontend Engineering",
+      "description": "Building responsive, accessible UI with React, Next.js, Tailwind, and modern tooling."
+    },
+    "backend": {
+      "title": "Backend Development",
+      "description": "Designing RESTful APIs and backend services with Node.js, Express, and Java Spring."
+    },
+    "ai": {
+      "title": "AI Integration",
+      "description": "Leveraging AI/ML APIs and models to deliver intelligent features and automation."
+    },
+    "architecture": {
+      "title": "Performance & Architecture",
+      "description": "Writing clean, scalable code with a focus on performance, best practices, and architecture."
+    }
+  },
+  "projects": {
+    "label": "Featured projects",
+    "viewAll": "View all projects",
+    "descriptions": {
+      "nexora": "Analytics dashboard for tracking business metrics in real-time with beautiful charts and reports.",
+      "codeflow": "Collaborative code snippets platform with folders, search, and team sharing.",
+      "devhub": "Scalable backend API with auth, role management, and rate limiting."
+    }
+  },
+  "experience": {
+    "label": "Experience highlights",
+    "items": {
+      "years": "2+ years of hands-on development experience",
+      "fullstack": "Built full-stack applications for clients & personal use",
+      "performance": "Strong focus on performance, scalability & clean code",
+      "learning": "Continuously learning and shipping better code"
+    }
+  },
+  "footer": {
+    "heading": "Let's build something amazing together",
+    "subheading": "Open to freelance and full-time opportunities.",
+    "rights": "All rights reserved.",
+    "builtWith": "Built with <heart></heart> and lots of coffee"
+  }
+}

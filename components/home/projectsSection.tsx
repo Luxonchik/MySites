@@ -1,11 +1,14 @@
 import { ArrowUpRight } from "lucide-react";
+import { useTranslations } from "next-intl";
 import { contacts, projects } from "@/lib/content";
 import { SectionHeading } from "@/components/ui/sectionHeading";
 
 export function ProjectsSection() {
+  const t = useTranslations("projects");
+
   return (
     <section id="projects" className="mx-auto flex max-w-6xl flex-col gap-8 px-6 pb-16 md:flex-row">
-      <SectionHeading label="Featured projects" />
+      <SectionHeading label={t("label")} />
       <div className="flex-1">
         <div className="grid gap-4 lg:grid-cols-3">
           {projects.map((project) => (
@@ -17,7 +20,7 @@ export function ProjectsSection() {
               />
               <h3 className="mt-4 text-sm font-semibold">{project.title}</h3>
               <p className="mt-2 text-xs leading-relaxed text-muted">
-                {project.description}
+                {t(`descriptions.${project.descriptionKey}`)}
               </p>
               <ul className="mt-4 flex flex-wrap gap-2">
                 {project.tags.map((tag) => (
@@ -39,7 +42,7 @@ export function ProjectsSection() {
             rel="noreferrer"
             className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-accent transition-opacity hover:opacity-80"
           >
-            View all projects
+            {t("viewAll")}
             <ArrowUpRight className="h-4 w-4" aria-hidden />
           </a>
         </div>
