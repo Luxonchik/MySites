@@ -19,7 +19,7 @@ export function TypingTitle({ line1, line2 }: TypingTitleProps) {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       return;
     }
-    // печать стартует с первого тика — до него SSR-текст остаётся видимым
+    // печать стартует с первого тика - до него SSR-текст остаётся видимым
     let typedChars = -1;
     const timer = setInterval(() => {
       typedChars += 1;

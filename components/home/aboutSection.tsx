@@ -1,6 +1,7 @@
 import { CircleAlert } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { aboutTraitKeys, languageSkills, stats } from "@/lib/content";
+import { CountUp } from "@/components/ui/countUp";
 
 const LEVEL_SEGMENTS = 5;
 
@@ -35,7 +36,9 @@ export function AboutSection() {
               className="flex flex-col items-center justify-center gap-3 p-6 text-center"
             >
               <stat.icon className="h-6 w-6 text-accent" aria-hidden />
-              <p className="text-3xl font-bold">{stat.value}</p>
+              <p className="text-3xl font-bold">
+                <CountUp value={stat.value} />
+              </p>
               <p className="font-mono text-[10px] uppercase tracking-[0.15em] text-muted">
                 {tStats(stat.labelKey)}
               </p>
@@ -63,7 +66,7 @@ export function AboutSection() {
                   aria-valuemin={0}
                   aria-valuemax={LEVEL_SEGMENTS}
                   aria-valuenow={lang.segments}
-                  aria-label={`${tLang(`names.${lang.key}`)} — ${tLang(`levels.${lang.levelKey}`)}`}
+                  aria-label={`${tLang(`names.${lang.key}`)} - ${tLang(`levels.${lang.levelKey}`)}`}
                 >
                   {Array.from({ length: LEVEL_SEGMENTS }, (_, i) => (
                     <span

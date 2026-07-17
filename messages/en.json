@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "Nikita — Frontend / Backend Developer",
-    "description": "Portfolio of Nikita — a junior developer in South Korea with a React/TypeScript foundation and a current focus on Go. Looking for a first developer role."
+    "title": "Nikita - Frontend / Backend Developer",
+    "description": "Portfolio of Nikita - a junior developer in South Korea with a React/TypeScript foundation and a current focus on Go. Looking for a first developer role."
   },
   "nav": {
     "about": "About",
@@ -21,7 +21,7 @@
   },
   "about": {
     "label": "About me",
-    "text": "My path: a math & CS focused school in Russia, then a move to South Korea in 2022 — Korean language program at Dongguk University, followed by a 6-month IT academy (AWS & Java Spring, certified). I've been writing frontend since 2020; these days my main focus is Go. I care about clean code, performance, and I ship what I start.",
+    "text": "My path: a math & CS focused school in Russia, then a move to South Korea in 2022 - Korean language program at Dongguk University, followed by a 6-month IT academy (AWS & Java Spring, certified). I've been writing frontend since 2020; these days my main focus is Go. I care about clean code, performance, and I ship what I start.",
     "traits": {
       "problemSolver": "Strong problem solver",
       "performance": "Performance focused",
@@ -31,7 +31,7 @@
   },
   "stats": {
     "coding": "Years writing code",
-    "korea": "In Korea since",
+    "korea": "Years in Korea",
     "age": "Years old"
   },
   "languages": {
@@ -59,7 +59,7 @@
     "label": "Core skills",
     "frontend": {
       "title": "Frontend Engineering",
-      "description": "Responsive, accessible UI with React, Next.js, TypeScript, and Tailwind — my strongest area since 2020."
+      "description": "Responsive, accessible UI with React, Next.js, TypeScript, and Tailwind - my strongest area since 2020."
     },
     "backend": {
       "title": "Backend Development",
@@ -70,8 +70,8 @@
       "description": "Completed a certified AWS intensive at a Korean IT academy: deployment, core services, cloud fundamentals."
     },
     "languages": {
-      "title": "RU · EN · KO",
-      "description": "Comfortable working in three languages — including Korean, learned at Dongguk University in Seoul."
+      "title": "RU / EN / KO",
+      "description": "Comfortable working in three languages - including Korean, learned at Dongguk University in Seoul."
     }
   },
   "ai": {
@@ -84,7 +84,7 @@
       },
       "config": {
         "title": "Configuration & oversight",
-        "text": "I configure agents per project — rules, agent docs, automations — and monitor the quality of what they produce."
+        "text": "I configure agents per project - rules, agent docs, automations - and monitor the quality of what they produce."
       },
       "review": {
         "title": "Code accountability",
@@ -96,11 +96,11 @@
     "label": "Projects",
     "viewAll": "More on GitHub",
     "status": {
-      "live": "Live · open source",
+      "live": "Live / open source",
       "wip": "In development"
     },
     "descriptions": {
-      "portfolio": "This website: Next.js 16 App Router, static generation, three languages via next-intl, no UI libraries — the code is on GitHub.",
+      "portfolio": "This website: Next.js 16 App Router, static generation, three languages via next-intl, no UI libraries - the code is on GitHub.",
       "nexora": "Analytics dashboard for tracking metrics in real-time with charts and reports.",
       "codeflow": "Collaborative code snippets platform with folders, search, and sharing.",
       "devhub": "Backend API in Go with auth, role management, and rate limiting."
@@ -111,19 +111,19 @@
     "items": {
       "start": {
         "title": "First lines of code",
-        "text": "Started with Python and Django in 9th grade — hard, but it hooked me."
+        "text": "Started with Python and Django in 9th grade - hard, but it hooked me."
       },
       "frontend": {
         "title": "Switched to frontend",
-        "text": "HTML, CSS, JavaScript, then React — self-taught, and it stuck for good."
+        "text": "HTML, CSS, JavaScript, then React - self-taught, and it stuck for good."
       },
       "move": {
-        "title": "School finished — moved to Korea",
+        "title": "School finished - moved to Korea",
         "text": "Graduated from a math & CS focused school in Russia and moved to South Korea."
       },
       "dongguk": {
         "title": "Dongguk University, Seoul",
-        "text": "Korean language program — from zero to working proficiency."
+        "text": "Korean language program - from zero to working proficiency."
       },
       "academy": {
         "title": "IT academy: AWS & Java Spring",
@@ -137,7 +137,7 @@
   },
   "footer": {
     "heading": "Let's build something amazing together",
-    "subheading": "Looking for my first developer role — Seoul or remote. Open to freelance too.",
+    "subheading": "Looking for my first developer role - Seoul or remote. Open to freelance too.",
     "rights": "All rights reserved.",
     "builtWith": "Built with <heart></heart> and lots of coffee"
   }

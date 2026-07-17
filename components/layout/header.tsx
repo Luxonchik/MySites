@@ -1,9 +1,9 @@
 import { useLocale } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
-import { MainNav } from "@/components/layout/mainNav";
+import { Nav } from "@/components/layout/nav";
 
-export function SiteHeader() {
+export function Header() {
   const locale = useLocale();
 
   return (
@@ -21,8 +21,8 @@ export function SiteHeader() {
         </Link>
         <div className="flex items-center gap-8">
           {/* simplification: nav скрыт на мобильных; бургер-меню добавить, когда секций станет больше */}
-          <MainNav />
-          {/* simplification: href="/" достаточно, пока страница одна; с появлением блога — переключать через usePathname */}
+          <Nav />
+          {/* simplification: href="/" достаточно, пока страница одна; с появлением блога - переключать через usePathname */}
           <div className="flex items-center gap-3">
             {routing.locales.map((l) => (
               <Link

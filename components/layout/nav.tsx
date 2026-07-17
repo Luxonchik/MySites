@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { navLinks } from "@/lib/content";
 
-export function MainNav() {
+export function Nav() {
   const t = useTranslations("nav");
   const [activeId, setActiveId] = useState<string | null>(null);
 

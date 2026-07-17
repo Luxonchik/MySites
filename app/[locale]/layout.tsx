@@ -5,6 +5,7 @@ import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { CursorGlow } from "@/components/ui/cursorGlow";
+import { ScrollProgress } from "@/components/ui/scrollProgress";
 import { ScrollReveal } from "@/components/ui/scrollReveal";
 import "../globals.css";
 
@@ -54,6 +55,7 @@ export default async function RootLayout({
           <style>{`[data-reveal]{opacity:1 !important;transform:none !important}`}</style>
         </noscript>
         <CursorGlow />
+        <ScrollProgress />
         <ScrollReveal />
         <NextIntlClientProvider>{children}</NextIntlClientProvider>
       </body>

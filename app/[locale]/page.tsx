@@ -1,5 +1,7 @@
 import { setRequestLocale } from "next-intl/server";
-import { SiteHeader } from "@/components/layout/siteHeader";
+import { techStack } from "@/lib/content";
+import { Header } from "@/components/layout/header";
+import { Marquee } from "@/components/ui/marquee";
 import { HeroSection } from "@/components/home/heroSection";
 import { AboutSection } from "@/components/home/aboutSection";
 import { TechStackSection } from "@/components/home/techStackSection";
@@ -7,7 +9,7 @@ import { AiSection } from "@/components/home/aiSection";
 import { CoreSkillsSection } from "@/components/home/coreSkillsSection";
 import { ProjectsSection } from "@/components/home/projectsSection";
 import { TimelineSection } from "@/components/home/timelineSection";
-import { SiteFooter } from "@/components/layout/siteFooter";
+import { Footer } from "@/components/layout/footer";
 
 export default async function Home({ params }: PageProps<"/[locale]">) {
   const { locale } = await params;
@@ -15,17 +17,19 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
 
   return (
     <>
-      <SiteHeader />
+      <Header />
       <main className="flex-1">
         <HeroSection />
+        <Marquee items={techStack.flatMap((category) => category.items)} />
+        <div className="h-16" aria-hidden />
         <AboutSection />
+        <TimelineSection />
         <TechStackSection />
         <AiSection />
         <CoreSkillsSection />
         <ProjectsSection />
-        <TimelineSection />
       </main>
-      <SiteFooter />
+      <Footer />
     </>
   );
 }

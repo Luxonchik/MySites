@@ -18,13 +18,14 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-// Тексты живут в messages/<locale>.json; здесь — структура, иконки и непереводимые данные.
+// Тексты живут в messages/<locale>.json; здесь - структура, иконки и непереводимые данные.
 
+// порядок ссылок = порядок секций на странице
 export const navLinks = [
   { key: "about", href: "#about" },
+  { key: "experience", href: "#experience" },
   { key: "skills", href: "#skills" },
   { key: "projects", href: "#projects" },
-  { key: "experience", href: "#experience" },
   { key: "contact", href: "#contact" },
 ] as const;
 
@@ -43,14 +44,14 @@ export interface Stat {
 
 export const stats: Stat[] = [
   { icon: CodeXml, value: "5+", labelKey: "coding" },
-  { icon: Globe, value: "2022", labelKey: "korea" },
+  { icon: Globe, value: "4", labelKey: "korea" },
   { icon: Users, value: "22", labelKey: "age" },
 ];
 
 export interface LanguageSkill {
   key: string;
   levelKey: string;
-  // заполненные сегменты из 5 — визуальный уровень владения
+  // заполненные сегменты из 5 - визуальный уровень владения
   segments: number;
 }
 
@@ -164,7 +165,7 @@ export const projects: Project[] = [
 export interface TimelineItem {
   icon: LucideIcon;
   key: string;
-  // период не переводится — годы одинаковы во всех локалях
+  // период не переводится - годы одинаковы во всех локалях
   period: string;
 }
 
@@ -173,9 +174,9 @@ export const timelineItems: TimelineItem[] = [
   { icon: CodeXml, key: "start", period: "2019" },
   { icon: Monitor, key: "frontend", period: "2020" },
   { icon: GraduationCap, key: "move", period: "2022" },
-  { icon: Languages, key: "dongguk", period: "2022 — 2023" },
-  { icon: Award, key: "academy", period: "2024 — 2025" },
-  { icon: Rocket, key: "now", period: "2025 — …" },
+  { icon: Languages, key: "dongguk", period: "2022-2023" },
+  { icon: Award, key: "academy", period: "2024-2025" },
+  { icon: Rocket, key: "now", period: "2025+" },
 ];
 
 export const contacts = {

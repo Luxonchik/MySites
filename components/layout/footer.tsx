@@ -9,7 +9,7 @@ const contactLinks = [
   { icon: Mail, title: "Email", ...contacts.email },
 ];
 
-export function SiteFooter() {
+export function Footer() {
   const t = useTranslations("footer");
 
   return (

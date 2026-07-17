@@ -13,8 +13,13 @@ export function AiSection() {
           {t("intro")}
         </p>
         <div className="mt-6 grid gap-4 md:grid-cols-3">
-          {aiCards.map((card) => (
-            <div key={card.key} className="border border-line bg-panel p-6">
+          {aiCards.map((card, index) => (
+            <div
+              key={card.key}
+              data-reveal
+              style={{ transitionDelay: `${index * 80}ms` }}
+              className="border border-line bg-panel p-6"
+            >
               <span className="inline-flex h-10 w-10 items-center justify-center border border-accent">
                 <card.icon className="h-5 w-5 text-accent" aria-hidden />
               </span>

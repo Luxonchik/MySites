@@ -22,7 +22,7 @@ npm run lint     # eslint
 ```
 app/[locale]/           маршруты (App Router) — только композиция, логика в components/lib
 components/<страница>/  секции и компоненты конкретной страницы (components/home/, components/blog/)
-components/layout/      каркас сайта: siteHeader, siteFooter
+components/layout/      каркас сайта: header, footer, nav
 components/ui/          глобальные переиспользуемые компоненты (sectionHeading, brandIcons)
 i18n/                   конфиг next-intl (routing, request, navigation)
 messages/               словари переводов: en.json (основной), ru.json, ko.json

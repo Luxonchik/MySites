@@ -118,6 +118,19 @@ body {
   }
 }
 
+/* --- Бегущая строка технологий --- */
+@media (prefers-reduced-motion: no-preference) {
+  .marquee-track {
+    animation: marquee 40s linear infinite;
+  }
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
 /* --- 3D-tilt карточек --- */
 .tilt-card {
   transition: transform 0.35s ease;

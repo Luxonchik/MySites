@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "title": "니키타 — 프론트엔드 / 백엔드 개발자",
+    "title": "니키타 - 프론트엔드 / 백엔드 개발자",
     "description": "한국 거주 주니어 개발자 니키타의 포트폴리오입니다. React/TypeScript 기반에 현재 Go에 집중하고 있으며, 첫 개발자 포지션을 찾고 있습니다."
   },
   "nav": {
@@ -31,7 +31,7 @@
   },
   "stats": {
     "coding": "년째 코딩 중",
-    "korea": "년부터 한국 거주",
+    "korea": "년째 한국 거주",
     "age": "세"
   },
   "languages": {
@@ -59,7 +59,7 @@
     "label": "핵심 역량",
     "frontend": {
       "title": "프론트엔드 엔지니어링",
-      "description": "React, Next.js, TypeScript, Tailwind로 만드는 반응형·접근성 높은 UI — 2020년부터 쌓아온 가장 강한 분야입니다."
+      "description": "React, Next.js, TypeScript, Tailwind로 만드는 반응형·접근성 높은 UI - 2020년부터 쌓아온 가장 강한 분야입니다."
     },
     "backend": {
       "title": "백엔드 개발",
@@ -70,7 +70,7 @@
       "description": "한국 IT 아카데미에서 AWS 과정을 수료했습니다: 배포, 핵심 서비스, 클라우드 기초."
     },
     "languages": {
-      "title": "RU · EN · KO",
+      "title": "RU / EN / KO",
       "description": "세 가지 언어로 편하게 일할 수 있습니다. 한국어는 서울 동국대학교에서 배웠습니다."
     }
   },
@@ -84,7 +84,7 @@
       },
       "config": {
         "title": "설정과 관리",
-        "text": "프로젝트에 맞게 에이전트를 설정하고 — 규칙, 에이전트 문서, 자동화 — 결과물의 품질을 관리합니다."
+        "text": "프로젝트에 맞게 에이전트를 설정하고 - 규칙, 에이전트 문서, 자동화 - 결과물의 품질을 관리합니다."
       },
       "review": {
         "title": "코드에 대한 책임",
@@ -96,11 +96,11 @@
     "label": "프로젝트",
     "viewAll": "GitHub에서 더 보기",
     "status": {
-      "live": "운영 중 · 오픈소스",
+      "live": "운영 중 / 오픈소스",
       "wip": "개발 중"
     },
     "descriptions": {
-      "portfolio": "이 웹사이트: Next.js 16 App Router, 정적 생성, next-intl 기반 3개 언어, UI 라이브러리 없이 직접 구현 — 코드는 GitHub에 공개되어 있습니다.",
+      "portfolio": "이 웹사이트: Next.js 16 App Router, 정적 생성, next-intl 기반 3개 언어, UI 라이브러리 없이 직접 구현 - 코드는 GitHub에 공개되어 있습니다.",
       "nexora": "차트와 리포트로 지표를 실시간 추적하는 분석 대시보드입니다.",
       "codeflow": "폴더, 검색, 공유 기능을 갖춘 협업 코드 스니펫 플랫폼입니다.",
       "devhub": "인증, 역할 관리, 속도 제한을 갖춘 Go 백엔드 API입니다."
@@ -115,10 +115,10 @@
       },
       "frontend": {
         "title": "프론트엔드로 전환",
-        "text": "HTML, CSS, JavaScript, 그리고 React — 독학으로 시작해 지금까지 이어지고 있습니다."
+        "text": "HTML, CSS, JavaScript, 그리고 React - 독학으로 시작해 지금까지 이어지고 있습니다."
       },
       "move": {
-        "title": "고등학교 졸업 — 한국행",
+        "title": "고등학교 졸업 - 한국행",
         "text": "러시아의 수학·정보 특화 고등학교를 졸업하고 한국으로 왔습니다."
       },
       "dongguk": {
@@ -137,7 +137,7 @@
   },
   "footer": {
     "heading": "함께 멋진 것을 만들어봐요",
-    "subheading": "첫 개발자 포지션을 찾고 있습니다 — 서울 또는 원격. 프리랜스도 환영합니다.",
+    "subheading": "첫 개발자 포지션을 찾고 있습니다 - 서울 또는 원격. 프리랜스도 환영합니다.",
     "rights": "모든 권리 보유.",
     "builtWith": "<heart></heart>와 많은 커피로 만들었습니다"
   }
