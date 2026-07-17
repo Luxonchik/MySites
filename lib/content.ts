@@ -1,6 +1,8 @@
 import {
   Atom,
   Award,
+  Bot,
+  BrainCircuit,
   Cloud,
   CodeXml,
   Database,
@@ -91,6 +93,11 @@ export const techStack: StackCategory[] = [
     titleKey: "tools",
     items: ["Git & GitHub", "AWS", "Docker", "ESLint & Prettier"],
   },
+  {
+    icon: Bot,
+    titleKey: "ai",
+    items: ["Claude Code", "Prompt Engineering", "Agent Workflows", "AI Code Review"],
+  },
 ];
 
 export interface CoreSkill {
@@ -98,11 +105,12 @@ export interface CoreSkill {
   key: string;
 }
 
+// языковую карточку убрали: языки с уровнями уже показаны в панели секции about
 export const coreSkills: CoreSkill[] = [
   { icon: Monitor, key: "frontend" },
   { icon: Server, key: "backend" },
+  { icon: BrainCircuit, key: "ai" },
   { icon: Cloud, key: "cloud" },
-  { icon: Languages, key: "languages" },
 ];
 
 export interface Project {

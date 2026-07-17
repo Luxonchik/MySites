@@ -52,7 +52,8 @@
     "frontend": "Frontend",
     "backend": "Backend",
     "databases": "Databases",
-    "tools": "Tools & Workflow"
+    "tools": "Tools & Workflow",
+    "ai": "AI Tools"
   },
   "coreSkills": {
     "label": "Core skills",
@@ -64,13 +65,13 @@
       "title": "Backend Development",
       "description": "Current focus: Go. REST APIs, databases, auth. Java Spring foundations from a 6-month intensive."
     },
+    "ai": {
+      "title": "AI-Assisted Development",
+      "description": "AI agents are part of my daily workflow: I configure them with rules and agent docs, supervise the output, and review every line before it ships."
+    },
     "cloud": {
       "title": "AWS & Cloud",
       "description": "Completed a certified AWS intensive at a Korean IT academy: deployment, core services, cloud fundamentals."
-    },
-    "languages": {
-      "title": "RU · EN · KO",
-      "description": "Comfortable working in three languages — including Korean, learned at Dongguk University in Seoul."
     }
   },
   "projects": {
