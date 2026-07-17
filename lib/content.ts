@@ -153,7 +153,7 @@ export const timelineItems: TimelineItem[] = [
   { icon: CodeXml, key: "start", period: "2019" },
   { icon: Monitor, key: "frontend", period: "2020" },
   { icon: GraduationCap, key: "move", period: "2022" },
-  { icon: Languages, key: "dongguk", period: "2022 — 2024" },
+  { icon: Languages, key: "dongguk", period: "2022 — 2023" },
   { icon: Award, key: "academy", period: "2024 — 2025" },
   { icon: Rocket, key: "now", period: "2025 — …" },
 ];
