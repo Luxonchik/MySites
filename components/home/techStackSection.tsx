@@ -6,7 +6,7 @@ export function TechStackSection() {
   const t = useTranslations("techStack");
 
   return (
-    <section id="skills" className="mx-auto flex max-w-6xl flex-col gap-8 px-6 pb-16 md:flex-row">
+    <section id="skills" data-reveal className="mx-auto flex max-w-6xl flex-col gap-8 px-6 pb-16 md:flex-row">
       <SectionHeading label={t("label")} />
       <div className="grid flex-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {techStack.map((category) => (

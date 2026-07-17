@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { ArrowUpRight, Mail } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { TypingTitle } from "@/components/home/typingTitle";
 
 export function HeroSection() {
   const t = useTranslations("hero");
@@ -9,11 +10,7 @@ export function HeroSection() {
     <section className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-16 md:grid-cols-2 md:py-24">
       <div>
         <p className="font-mono text-sm text-accent">{t("greeting")}</p>
-        <h1 className="mt-4 text-4xl font-bold leading-tight tracking-tight md:text-5xl">
-          {t("titleLine1")}
-          <br />
-          <span className="text-accent">{t("titleLine2")}</span>
-        </h1>
+        <TypingTitle line1={t("titleLine1")} line2={t("titleLine2")} />
         <p className="mt-6 max-w-md text-sm leading-relaxed text-muted">
           {t("description")}
         </p>

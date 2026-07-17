@@ -7,7 +7,7 @@ export function AboutSection() {
   const tStats = useTranslations("stats");
 
   return (
-    <section id="about" className="mx-auto grid max-w-6xl gap-6 px-6 pb-16 lg:grid-cols-2">
+    <section id="about" data-reveal className="mx-auto grid max-w-6xl gap-6 px-6 pb-16 lg:grid-cols-2">
       <div className="border border-line bg-panel p-8">
         <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-accent">
           {t("label")}

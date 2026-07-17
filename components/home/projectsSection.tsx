@@ -2,37 +2,40 @@ import { ArrowUpRight } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { contacts, projects } from "@/lib/content";
 import { SectionHeading } from "@/components/ui/sectionHeading";
+import { TiltCard } from "@/components/ui/tiltCard";
 
 export function ProjectsSection() {
   const t = useTranslations("projects");
 
   return (
-    <section id="projects" className="mx-auto flex max-w-6xl flex-col gap-8 px-6 pb-16 md:flex-row">
+    <section id="projects" data-reveal className="mx-auto flex max-w-6xl flex-col gap-8 px-6 pb-16 md:flex-row">
       <SectionHeading label={t("label")} />
       <div className="flex-1">
         <div className="grid gap-4 lg:grid-cols-3">
           {projects.map((project) => (
-            <article key={project.title} className="border border-line bg-panel p-5">
-              {/* simplification: вместо скриншотов проектов — плейсхолдер; заменить на реальные превью в public/projects/ */}
-              <div
-                className="aspect-video border border-line bg-[linear-gradient(135deg,#141414_0%,#1d0a0a_100%)]"
-                aria-hidden
-              />
-              <h3 className="mt-4 text-sm font-semibold">{project.title}</h3>
-              <p className="mt-2 text-xs leading-relaxed text-muted">
-                {t(`descriptions.${project.descriptionKey}`)}
-              </p>
-              <ul className="mt-4 flex flex-wrap gap-2">
-                {project.tags.map((tag) => (
-                  <li
-                    key={tag}
-                    className="border border-line px-2 py-1 font-mono text-[10px] uppercase tracking-wide text-accent"
-                  >
-                    {tag}
-                  </li>
-                ))}
-              </ul>
-            </article>
+            <TiltCard key={project.title}>
+              <article className="h-full border border-line bg-panel p-5">
+                {/* simplification: вместо скриншотов проектов — плейсхолдер; заменить на реальные превью в public/projects/ */}
+                <div
+                  className="aspect-video border border-line bg-[linear-gradient(135deg,#141414_0%,#1d0a0a_100%)]"
+                  aria-hidden
+                />
+                <h3 className="mt-4 text-sm font-semibold">{project.title}</h3>
+                <p className="mt-2 text-xs leading-relaxed text-muted">
+                  {t(`descriptions.${project.descriptionKey}`)}
+                </p>
+                <ul className="mt-4 flex flex-wrap gap-2">
+                  {project.tags.map((tag) => (
+                    <li
+                      key={tag}
+                      className="border border-line px-2 py-1 font-mono text-[10px] uppercase tracking-wide text-accent"
+                    >
+                      {tag}
+                    </li>
+                  ))}
+                </ul>
+              </article>
+            </TiltCard>
           ))}
         </div>
         <div className="mt-8 text-center">

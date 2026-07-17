@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
+import { CursorGlow } from "@/components/ui/cursorGlow";
+import { ScrollReveal } from "@/components/ui/scrollReveal";
 import "../globals.css";
 
 const geistSans = Geist({
@@ -47,6 +49,12 @@ export default async function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full scroll-smooth antialiased`}
     >
       <body className="flex min-h-full flex-col font-sans">
+        {/* если JS выключен, [data-reveal]-секции остаются видимыми */}
+        <noscript>
+          <style>{`[data-reveal]{opacity:1 !important;transform:none !important}`}</style>
+        </noscript>
+        <CursorGlow />
+        <ScrollReveal />
         <NextIntlClientProvider>{children}</NextIntlClientProvider>
       </body>
     </html>

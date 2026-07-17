@@ -1,10 +1,9 @@
-import { useLocale, useTranslations } from "next-intl";
+import { useLocale } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
-import { navLinks } from "@/lib/content";
+import { MainNav } from "@/components/layout/mainNav";
 
 export function SiteHeader() {
-  const t = useTranslations("nav");
   const locale = useLocale();
 
   return (
@@ -22,17 +21,7 @@ export function SiteHeader() {
         </Link>
         <div className="flex items-center gap-8">
           {/* simplification: nav скрыт на мобильных; бургер-меню добавить, когда секций станет больше */}
-          <nav className="hidden items-center gap-8 md:flex">
-            {navLinks.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                className="font-mono text-xs uppercase tracking-[0.15em] text-muted transition-colors hover:text-foreground"
-              >
-                {t(link.key)}
-              </a>
-            ))}
-          </nav>
+          <MainNav />
           {/* simplification: href="/" достаточно, пока страница одна; с появлением блога — переключать через usePathname */}
           <div className="flex items-center gap-3">
             {routing.locales.map((l) => (

@@ -6,7 +6,7 @@ export function ExperienceSection() {
   const t = useTranslations("experience");
 
   return (
-    <section id="experience" className="mx-auto flex max-w-6xl flex-col gap-8 px-6 pb-16 md:flex-row">
+    <section id="experience" data-reveal className="mx-auto flex max-w-6xl flex-col gap-8 px-6 pb-16 md:flex-row">
       <SectionHeading label={t("label")} />
       <div className="grid flex-1 gap-px border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
         {experienceHighlights.map((highlight) => (
