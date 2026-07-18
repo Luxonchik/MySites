@@ -97,13 +97,13 @@
     "viewAll": "More on GitHub",
     "status": {
       "live": "Live / open source",
-      "wip": "In development"
+      "code": "Code on GitHub"
     },
     "descriptions": {
       "portfolio": "This website: Next.js 16 App Router, static generation, three languages via next-intl, no UI libraries - the code is on GitHub.",
-      "nexora": "Analytics dashboard for tracking metrics in real-time with charts and reports.",
-      "codeflow": "Collaborative code snippets platform with folders, search, and sharing.",
-      "devhub": "Backend API in Go with auth, role management, and rate limiting."
+      "shopik": "E-commerce app with a Java Spring Boot backend: Spring Security, JWT, JPA, PostgreSQL, and a React frontend.",
+      "lupify": "Real-time chat: custom JWT auth, Socket.io messaging, online presence, image uploads, and API rate limiting.",
+      "dentwise": "Dental appointment platform: 3-step booking flow, admin dashboard, email notifications, and subscription payments."
     }
   },
   "timeline": {

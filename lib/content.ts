@@ -130,7 +130,7 @@ export interface Project {
   title: string;
   descriptionKey: string;
   tags: string[];
-  status: "live" | "wip";
+  status: "live" | "code";
   href?: string;
 }
 
@@ -143,22 +143,25 @@ export const projects: Project[] = [
     href: "https://github.com/Luxonchik/MySites",
   },
   {
-    title: "Nexora Analytics",
-    descriptionKey: "nexora",
-    tags: ["Next.js", "TypeScript", "Tailwind", "Recharts"],
-    status: "wip",
+    title: "Shopik",
+    descriptionKey: "shopik",
+    tags: ["Java Spring", "Spring Security", "PostgreSQL", "React"],
+    status: "code",
+    href: "https://github.com/Luxonchik/shopik",
   },
   {
-    title: "CodeFlow",
-    descriptionKey: "codeflow",
-    tags: ["Next.js", "TypeScript", "Tailwind", "Zustand"],
-    status: "wip",
+    title: "Lupify",
+    descriptionKey: "lupify",
+    tags: ["React", "Node.js", "Socket.io", "MongoDB"],
+    status: "code",
+    href: "https://github.com/Luxonchik/Lupify",
   },
   {
-    title: "DevHub API",
-    descriptionKey: "devhub",
-    tags: ["Go", "PostgreSQL", "JWT", "Docker"],
-    status: "wip",
+    title: "DentWise",
+    descriptionKey: "dentwise",
+    tags: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],
+    status: "code",
+    href: "https://github.com/Luxonchik/dentwise",
   },
 ];
 

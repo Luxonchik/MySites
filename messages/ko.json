@@ -97,13 +97,13 @@
     "viewAll": "GitHub에서 더 보기",
     "status": {
       "live": "운영 중 / 오픈소스",
-      "wip": "개발 중"
+      "code": "GitHub 코드 공개"
     },
     "descriptions": {
       "portfolio": "이 웹사이트: Next.js 16 App Router, 정적 생성, next-intl 기반 3개 언어, UI 라이브러리 없이 직접 구현 - 코드는 GitHub에 공개되어 있습니다.",
-      "nexora": "차트와 리포트로 지표를 실시간 추적하는 분석 대시보드입니다.",
-      "codeflow": "폴더, 검색, 공유 기능을 갖춘 협업 코드 스니펫 플랫폼입니다.",
-      "devhub": "인증, 역할 관리, 속도 제한을 갖춘 Go 백엔드 API입니다."
+      "shopik": "Java Spring Boot 백엔드 쇼핑몰: Spring Security, JWT, JPA, PostgreSQL, React 프론트엔드.",
+      "lupify": "실시간 채팅 앱: 자체 구현 JWT 인증, Socket.io 메시징, 온라인 상태 표시, 이미지 업로드, 요청 제한.",
+      "dentwise": "치과 예약 플랫폼: 3단계 예약 흐름, 관리자 대시보드, 이메일 알림, 구독 결제."
     }
   },
   "timeline": {
