@@ -134,8 +134,8 @@ export interface Project {
   href?: string;
   // угловая плашка на превью — личный проект в активной работе
   pet?: boolean;
-  // путь к скриншоту в public/projects/; нет — рисуем фирменную обложку-монограмму
-  image?: string;
+  // скриншоты в public/; несколько — листаются галереей, ноль — обложка-монограмма
+  images?: string[];
 }
 
 export const projects: Project[] = [
@@ -146,6 +146,7 @@ export const projects: Project[] = [
     status: "wip",
     href: "https://github.com/Luxonchik/Poke-Chart",
     pet: true,
+    images: ["/pokeChart.png"],
   },
   {
     title: "Portfolio & Blog",
@@ -160,6 +161,7 @@ export const projects: Project[] = [
     tags: ["Java Spring", "Spring Security", "PostgreSQL", "React"],
     status: "code",
     href: "https://github.com/Luxonchik/shopik",
+    images: ["/Shopiks.png"],
   },
   {
     title: "Lupify",
@@ -167,6 +169,7 @@ export const projects: Project[] = [
     tags: ["React", "Node.js", "Socket.io", "MongoDB"],
     status: "code",
     href: "https://github.com/Luxonchik/Lupify",
+    images: ["/lupify1.png", "/lupify2.png"],
   },
   {
     title: "DentWise",
@@ -174,6 +177,7 @@ export const projects: Project[] = [
     tags: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],
     status: "code",
     href: "https://github.com/Luxonchik/dentwise",
+    images: ["/dentwise.png", "/dentwise2.png", "/dentwise3.png"],
   },
 ];
 

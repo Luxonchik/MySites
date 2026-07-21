@@ -1,9 +1,9 @@
-import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { contacts, projects } from "@/lib/content";
 import { SectionHeading } from "@/components/ui/sectionHeading";
 import { TiltCard } from "@/components/ui/tiltCard";
+import { ProjectGallery } from "@/components/home/projectGallery";
 
 export function ProjectsSection() {
   const t = useTranslations("projects");
@@ -16,30 +16,11 @@ export function ProjectsSection() {
           {projects.map((project) => (
             <TiltCard key={project.title}>
               <article className="h-full border border-line bg-panel p-5">
-                <div className="relative aspect-video overflow-hidden border border-line bg-[linear-gradient(135deg,#141414_0%,#1d0a0a_100%)]">
-                  {project.image ? (
-                    <Image
-                      src={project.image}
-                      alt={project.title}
-                      fill
-                      sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 90vw"
-                      className="object-cover"
-                    />
-                  ) : (
-                    // обложка-монограмма, пока нет реального скриншота в public/projects/
-                    <span
-                      aria-hidden
-                      className="absolute inset-0 flex items-center justify-center font-mono text-6xl font-bold text-accent/15"
-                    >
-                      {project.title.charAt(0)}
-                    </span>
-                  )}
-                  {project.pet && (
-                    <span className="absolute left-0 top-0 bg-accent px-2 py-1 font-mono text-[10px] uppercase tracking-wide text-background">
-                      {t("petBadge")}
-                    </span>
-                  )}
-                </div>
+                <ProjectGallery
+                  title={project.title}
+                  images={project.images}
+                  petLabel={project.pet ? t("petBadge") : undefined}
+                />
                 <div className="mt-4 flex items-center justify-between gap-3">
                   <h3 className="text-sm font-semibold">
                     {project.href ? (
