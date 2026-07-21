@@ -134,6 +134,8 @@ export interface Project {
   href?: string;
   // угловая плашка на превью — личный проект в активной работе
   pet?: boolean;
+  // путь к скриншоту в public/projects/; нет — рисуем фирменную обложку-монограмму
+  image?: string;
 }
 
 export const projects: Project[] = [

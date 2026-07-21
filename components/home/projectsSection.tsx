@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { contacts, projects } from "@/lib/content";
@@ -15,11 +16,24 @@ export function ProjectsSection() {
           {projects.map((project) => (
             <TiltCard key={project.title}>
               <article className="h-full border border-line bg-panel p-5">
-                {/* simplification: вместо скриншотов проектов - плейсхолдер; заменить на реальные превью в public/projects/ */}
-                <div
-                  className="relative aspect-video border border-line bg-[linear-gradient(135deg,#141414_0%,#1d0a0a_100%)]"
-                  aria-hidden={!project.pet}
-                >
+                <div className="relative aspect-video overflow-hidden border border-line bg-[linear-gradient(135deg,#141414_0%,#1d0a0a_100%)]">
+                  {project.image ? (
+                    <Image
+                      src={project.image}
+                      alt={project.title}
+                      fill
+                      sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 90vw"
+                      className="object-cover"
+                    />
+                  ) : (
+                    // обложка-монограмма, пока нет реального скриншота в public/projects/
+                    <span
+                      aria-hidden
+                      className="absolute inset-0 flex items-center justify-center font-mono text-6xl font-bold text-accent/15"
+                    >
+                      {project.title.charAt(0)}
+                    </span>
+                  )}
                   {project.pet && (
                     <span className="absolute left-0 top-0 bg-accent px-2 py-1 font-mono text-[10px] uppercase tracking-wide text-background">
                       {t("petBadge")}
