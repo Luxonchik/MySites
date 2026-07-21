@@ -130,8 +130,10 @@ export interface Project {
   title: string;
   descriptionKey: string;
   tags: string[];
-  status: "live" | "code";
+  status: "live" | "code" | "wip";
   href?: string;
+  // угловая плашка на превью — личный проект в активной работе
+  pet?: boolean;
 }
 
 export const projects: Project[] = [
@@ -139,8 +141,9 @@ export const projects: Project[] = [
     title: "PokeChart",
     descriptionKey: "pokechart",
     tags: ["Go", "Microservices", "Gemini Vision", "PostgreSQL", "Next.js"],
-    status: "code",
+    status: "wip",
     href: "https://github.com/Luxonchik/Poke-Chart",
+    pet: true,
   },
   {
     title: "Portfolio & Blog",

@@ -95,9 +95,11 @@
   "projects": {
     "label": "Projects",
     "viewAll": "More on GitHub",
+    "petBadge": "Pet project",
     "status": {
       "live": "Live / open source",
-      "code": "Code on GitHub"
+      "code": "Code on GitHub",
+      "wip": "In development"
     },
     "descriptions": {
       "pokechart": "Full-stack price-tracking platform on Go microservices. Recognizes trading cards from photos with Gemini Vision - including hallucination guards and image-based matching - and serves price history to a Next.js frontend.",

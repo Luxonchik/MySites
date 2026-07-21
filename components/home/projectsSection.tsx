@@ -17,9 +17,15 @@ export function ProjectsSection() {
               <article className="h-full border border-line bg-panel p-5">
                 {/* simplification: вместо скриншотов проектов - плейсхолдер; заменить на реальные превью в public/projects/ */}
                 <div
-                  className="aspect-video border border-line bg-[linear-gradient(135deg,#141414_0%,#1d0a0a_100%)]"
-                  aria-hidden
-                />
+                  className="relative aspect-video border border-line bg-[linear-gradient(135deg,#141414_0%,#1d0a0a_100%)]"
+                  aria-hidden={!project.pet}
+                >
+                  {project.pet && (
+                    <span className="absolute left-0 top-0 bg-accent px-2 py-1 font-mono text-[10px] uppercase tracking-wide text-background">
+                      {t("petBadge")}
+                    </span>
+                  )}
+                </div>
                 <div className="mt-4 flex items-center justify-between gap-3">
                   <h3 className="text-sm font-semibold">
                     {project.href ? (
@@ -40,7 +46,9 @@ export function ProjectsSection() {
                     className={`shrink-0 border px-2 py-0.5 font-mono text-[10px] uppercase tracking-wide ${
                       project.status === "live"
                         ? "border-accent text-accent"
-                        : "border-line text-muted"
+                        : project.status === "wip"
+                          ? "border-accent/60 text-accent"
+                          : "border-line text-muted"
                     }`}
                   >
                     {t(`status.${project.status}`)}

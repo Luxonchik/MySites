@@ -95,9 +95,11 @@
   "projects": {
     "label": "프로젝트",
     "viewAll": "GitHub에서 더 보기",
+    "petBadge": "개인 프로젝트",
     "status": {
       "live": "운영 중 / 오픈소스",
-      "code": "GitHub 코드 공개"
+      "code": "GitHub 코드 공개",
+      "wip": "개발 중"
     },
     "descriptions": {
       "pokechart": "Go 마이크로서비스 기반 풀스택 가격 추적 플랫폼. Gemini Vision으로 사진에서 카드를 인식하고(환각 방지 및 이미지 기반 매칭 포함), Next.js 프론트엔드에 가격 이력을 제공합니다.",
