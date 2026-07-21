@@ -100,6 +100,7 @@
       "code": "Code on GitHub"
     },
     "descriptions": {
+      "pokechart": "Full-stack price-tracking platform on Go microservices. Recognizes trading cards from photos with Gemini Vision - including hallucination guards and image-based matching - and serves price history to a Next.js frontend.",
       "portfolio": "This website: Next.js 16 App Router, static generation, three languages via next-intl, no UI libraries - the code is on GitHub.",
       "shopik": "E-commerce app with a Java Spring Boot backend: Spring Security, JWT, JPA, PostgreSQL, and a React frontend.",
       "lupify": "Real-time chat: custom JWT auth, Socket.io messaging, online presence, image uploads, and API rate limiting.",

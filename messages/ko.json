@@ -100,6 +100,7 @@
       "code": "GitHub 코드 공개"
     },
     "descriptions": {
+      "pokechart": "Go 마이크로서비스 기반 풀스택 가격 추적 플랫폼. Gemini Vision으로 사진에서 카드를 인식하고(환각 방지 및 이미지 기반 매칭 포함), Next.js 프론트엔드에 가격 이력을 제공합니다.",
       "portfolio": "이 웹사이트: Next.js 16 App Router, 정적 생성, next-intl 기반 3개 언어, UI 라이브러리 없이 직접 구현 - 코드는 GitHub에 공개되어 있습니다.",
       "shopik": "Java Spring Boot 백엔드 쇼핑몰: Spring Security, JWT, JPA, PostgreSQL, React 프론트엔드.",
       "lupify": "실시간 채팅 앱: 자체 구현 JWT 인증, Socket.io 메시징, 온라인 상태 표시, 이미지 업로드, 요청 제한.",

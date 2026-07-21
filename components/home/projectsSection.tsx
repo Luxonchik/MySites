@@ -11,7 +11,7 @@ export function ProjectsSection() {
     <section id="projects" data-reveal className="mx-auto flex max-w-6xl flex-col gap-8 px-6 pb-16 md:flex-row">
       <SectionHeading label={t("label")} />
       <div className="flex-1">
-        <div className="grid gap-4 sm:grid-cols-2">
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {projects.map((project) => (
             <TiltCard key={project.title}>
               <article className="h-full border border-line bg-panel p-5">

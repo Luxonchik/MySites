@@ -136,6 +136,13 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "PokeChart",
+    descriptionKey: "pokechart",
+    tags: ["Go", "Microservices", "Gemini Vision", "PostgreSQL", "Next.js"],
+    status: "code",
+    href: "https://github.com/Luxonchik/Poke-Chart",
+  },
+  {
     title: "Portfolio & Blog",
     descriptionKey: "portfolio",
     tags: ["Next.js 16", "TypeScript", "Tailwind", "next-intl"],
