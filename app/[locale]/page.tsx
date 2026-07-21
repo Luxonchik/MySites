@@ -21,7 +21,7 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
       <main className="flex-1">
         <HeroSection />
         <Marquee items={techStack.flatMap((category) => category.items)} />
-        <div className="h-16" aria-hidden />
+        <div className="h-10" aria-hidden />
         <AboutSection />
         <TimelineSection />
         <TechStackSection />
