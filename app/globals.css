@@ -16,8 +16,9 @@
   --color-line: var(--line);
   --color-muted: var(--muted);
   --color-accent: var(--accent);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Geist для латиницы и кириллицы; Noto Sans KR подхватывает хангыль на корейской локали */
+  --font-sans: var(--font-geist-sans), var(--font-kr, ui-sans-serif), sans-serif;
+  --font-mono: var(--font-geist-mono), var(--font-kr, ui-monospace), monospace;
 }
 
 body {
