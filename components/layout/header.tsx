@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { useLocale } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
@@ -9,15 +10,15 @@ export function Header() {
   return (
     <header className="sticky top-0 z-10 border-b border-line bg-background/80 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
-        <Link href="/" aria-label="Home" className="text-accent">
-          <svg viewBox="0 0 24 24" className="h-7 w-7" fill="none" aria-hidden>
-            <path
-              d="M4 20V4l8 9 8-9v16"
-              stroke="currentColor"
-              strokeWidth="2.5"
-              strokeLinecap="square"
-            />
-          </svg>
+        <Link href="/" aria-label="Home" className="flex items-center">
+          <Image
+            src="/nikita-logo-transparent.png"
+            alt="Nikita"
+            width={32}
+            height={37}
+            className="h-8 w-auto"
+            priority
+          />
         </Link>
         <div className="flex items-center gap-8">
           {/* simplification: nav скрыт на мобильных; бургер-меню добавить, когда секций станет больше */}
