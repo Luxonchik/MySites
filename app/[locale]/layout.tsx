@@ -27,7 +27,7 @@ const notoKR = Noto_Sans_KR({
   preload: false,
 });
 
-const SITE_URL = "https://nikita-portfolio.vercel.app";
+const SITE_URL = "https://my-sites-iota.vercel.app";
 const OG_LOCALES: Record<string, string> = {
   en: "en_US",
   ru: "ru_RU",
