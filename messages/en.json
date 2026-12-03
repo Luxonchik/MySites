@@ -14,14 +14,14 @@
     "greeting": "Hi, I'm Nikita",
     "titleLine1": "Frontend / Backend",
     "titleLine2": "Developer",
-    "description": "22-year-old developer based in South Korea. Solid frontend foundation with React and TypeScript, currently going deeper into backend with Go. Completed a 6-month AWS & Java Spring intensive. Building real projects and looking for my first developer role.",
+    "description": "22-year-old developer based in South Korea. Solid frontend foundation with React and TypeScript, currently going deeper into backend with Go. Completed a 6-month, 308-hour AWS & Java Spring course at a Korean IT academy. Building real projects and looking for my first developer role.",
     "viewProjects": "View projects",
     "contactMe": "Contact me",
     "imageAlt": "Stylized silhouette of a developer on a dark background with red accents"
   },
   "about": {
     "label": "About me",
-    "text": "My path: a math & CS focused school in Russia, then a move to South Korea in 2022 - Korean language program at Dongguk University, followed by a 6-month IT academy (AWS & Java Spring, certified). I've been writing frontend since 2020; these days my main focus is Go. I care about clean code, performance, and I ship what I start.",
+    "text": "My path: a math & CS focused school in Russia, then a move to South Korea in 2022 - Korean language program at Dongguk University, followed by a 6-month IT academy course (AWS & Java Spring, 308 hours, certified). I've been writing frontend since 2020; these days my main focus is Go. I care about clean code, performance, and I ship what I start.",
     "traits": {
       "problemSolver": "Strong problem solver",
       "performance": "Performance focused",
@@ -63,7 +63,7 @@
     },
     "backend": {
       "title": "Backend Development",
-      "description": "Current focus: Go. REST APIs, databases, auth. Java Spring foundations from a 6-month intensive."
+      "description": "Current focus: Go. REST APIs, databases, auth. Java Spring foundations from a 308-hour IT academy course."
     },
     "cloud": {
       "title": "AWS & Cloud",
@@ -130,7 +130,7 @@
       },
       "academy": {
         "title": "IT academy: AWS & Java Spring",
-        "text": "6-month intensive, certified. Backend and cloud fundamentals."
+        "text": "6 months, 308 hours, 100% attendance. Spring web projects deployed on AWS."
       },
       "now": {
         "title": "Focused on Go",
